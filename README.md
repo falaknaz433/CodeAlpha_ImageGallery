@@ -20,9 +20,7 @@ The project includes a clean layout, smooth hover effects, a lightbox view, and 
 
 - HTML5  
 - CSS3  
-- JavaScript (Vanilla JS)
+- JavaScript 
 
----
 
-## 📂 Project Structure
 
